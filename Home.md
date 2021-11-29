@@ -15,7 +15,11 @@ La idea es tener un chásis lo suficientemente grande para poder poner una proto
 
 No me encontré muchos problemas a la hora de cortar madera, lo único el dolor de brazo de después, pero me encantó tener trabajo manual después de 3 años sólo trabajando con el ordenador programando.
 
-## Diseño de las pinzas
+## Diseño de la pinza
+
+Esta parte sí que me ha dado bastantes quebraderos de cabeza. El problema esque crees que tienes unas medidas ya precisas y empiezas a diseñar, y luego te das cuenta de que no, de que tienes que cambiar el diseño como 8 veces porque cambias el cabezal del servo, o porque era más grande de lo que creías, o por mil razones más.
+
+Me ha frustrado mucho la idea de no poder hacer el diseño que yo tenía en mente desde un principio. Cogí muchas ideas de diseños en Internet 
 
 
 
