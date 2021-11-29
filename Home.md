@@ -19,7 +19,19 @@ No me encontré muchos problemas a la hora de cortar madera, lo único el dolor 
 
 Esta parte sí que me ha dado bastantes quebraderos de cabeza. El problema esque crees que tienes unas medidas ya precisas y empiezas a diseñar, y luego te das cuenta de que no, de que tienes que cambiar el diseño como 8 veces porque cambias el cabezal del servo, o porque era más grande de lo que creías, o por mil razones más.
 
-Me ha frustrado mucho la idea de no poder hacer el diseño que yo tenía en mente desde un principio. Cogí muchas ideas de diseños en Internet 
+Me ha frustrado mucho la idea de no poder hacer el diseño que yo tenía en mente desde un principio. Cogí muchas ideas de diseños en Internet y me creé uno propio sobre papel del que me sentí bastante orgullosa. 
+
+Yo toda ilusionada voy a hacer ese diseño en Freecad (aplicación que estamos usando para diseñas las distintas piezas del coche), pero resulta que para hacer una de las piezas necesitaba tener un Workbench aparte, uno a instalar. 
+
+No me preocupé mucho y fui a seguir los pasos para instalarlo, pero no pude, no sé porqué todavía xd. Así que nada, yo con toda desilusión me puse a diseñar la pinza más común que hay, peor en vez de con un servo pequeño, con un pedazo servo de la leche, qué se le va a hacer.
+
+Aunque me sentí muy mal, al final estoy muy orgullosa de mi pinza.
+
+**Diseño de la base de la pinza**
+
+No sé muy bien de qué tamaño hacerlo para que cuadren los dos engranajes y aparte hacer el hueco para el servo, que esa es otra.
+
+Una base de 50mm no tiene nada de sentido porque teniendo un chásis frontal de 100mm de alto y 160mm de largo pues habrá que hacerla más grande.
 
 
 
