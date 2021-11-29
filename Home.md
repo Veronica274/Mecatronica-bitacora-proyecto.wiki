@@ -8,6 +8,9 @@ En este proyecto me estoy encargando de hacer el diseño de la pinza, el ensambl
 
 **Construcción del chásis**
 
+Al no tener a mano ninguna impresora 3D a mano la mayoría del tiempo, decidimos hacer el chásis del coche con madera (contrachapado cutre).
+La verdad esque me lo pasé realmente bien cortando la madera (ya que me encanta el trabajo manual) con la segueta en mi habitación (mi madre no tanto al ver cómo quedó mi habitación xd), pero a ver, si no se tiene un espacio de trabajo adecuado tampoco es mi culpa mamá.
+
 
 
  
