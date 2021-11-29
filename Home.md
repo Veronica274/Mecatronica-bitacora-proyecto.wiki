@@ -31,7 +31,11 @@ Aunque me sentí muy mal, al final estoy muy orgullosa de mi pinza.
 
 No sé muy bien de qué tamaño hacerlo para que cuadren los dos engranajes y aparte hacer el hueco para el servo, que esa es otra.
 
-Una base de 50mm no tiene nada de sentido porque teniendo un chásis frontal de 100mm de alto y 160mm de largo pues habrá que hacerla más grande.
+Una base de 50mm no tiene nada de sentido porque teniendo un chásis frontal de 100mm de alto y 160mm de largo pues habrá que hacerla más grande. Además de que tiene que caber el servo Futaba S3003, así que nada, a ampliar el diseño.
+
+**Engranajes**
+
+Los engranajes me ha encantado hacerlos, son súper chulos y quedan genial, a ver si consigo que queden a la misma distancia del centro porque si no va a quedar fatal.
 
 
 
