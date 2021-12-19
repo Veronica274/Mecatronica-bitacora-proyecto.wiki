@@ -37,6 +37,20 @@ Una base de 50mm no tiene nada de sentido porque teniendo un chásis frontal de 
 
 Los engranajes me ha encantado hacerlos, son súper chulos y quedan genial, a ver si consigo que queden a la misma distancia del centro porque si no va a quedar fatal.
 
+**Piezas de arriba de la pinza**
+
+Estas piezas me has resultado particularmente difíciles de hacer, con tanta forma y con tanto ángulo distinto, yo me entiendo. Pero la verdad esque de ellas estoy muy orgullosa.
+
+## Momento de soldar
+
+Dios mío hacía años que no soldaba, y la verdad esque ha sido una experiencia brutal. Que me he cargado un botón, pues sí, pero y lo bien que me lo he pasado? Mi madre no se lo pasó tan bien cuando entró en mi habitación y olió a humo, pero en el laboratorio habilitado se hizo genial.
+
+Me da mucha rabia que al final no vayamos a poder usar el mando. Peor oye, al menos lo hicimos, no entiendo por qué decidió no ir una vez soldados los botones. Lo mismo esque no somos tan pros soldando como pensábamos...
+
+## Juntarlo todo
+
+Ay qué felicidad verlo todo junto y funcionando, Irene y yo no podemos estar más contentas. Nos ha costado mucho y tiene funcionamientos que son distintos a lo que pensábamos, pero está genial; súper contentas.
+
 
 
 
